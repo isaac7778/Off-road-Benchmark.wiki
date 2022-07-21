@@ -1,8 +1,8 @@
 # Document
-1. [How to train custom agent](#1.-How-to-train-custom-agent)
-2. [How to test custom agent](#2.-How-to-test-custom-agent)
+1. [Train custom agent](#1.-Train-custom-agent)
+2. [Evaluate custom agent](#2.-How-to-test-custom-agent)
 
-## 1. How to train custom agent
+## 1. Train custom agent
 ```python
 from carla_game.carla_gamev09 import CarlaEnv
 
@@ -24,7 +24,7 @@ while not done:
     next_state, reward, done, info = env.step([throttle, steering, brake])
 ```
 
-## 2. How to evaluate custom agent
+## 2. Evaluate custom agent
 modify main_benchmark.py 
 
 you should make AgentWarpper class to use custom agent.
