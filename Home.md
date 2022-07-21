@@ -1,6 +1,7 @@
 # Document
 1. [Train custom agent](#1-train-custom-agent)
 2. [Evaluate custom agent](#2-evaluate-custom-agent)
+3. [Use custom reward function](#3-use-custom-reward-function)
 
 ## 1. Train custom agent
 ```python
@@ -55,5 +56,6 @@ python main_benchmark.py --load-dir LOADDIR # path of model weight
                          --sensor_state # sersor observation is used as state.
                          --port # port of server
 ```
-
+### 3. Use custom reward function
+[get_reward_done](https://github.com/lssac7778/Off-road-Benchmark/blob/main/carla_game/carla_gamev09.py#L504) function generate reward and decide whether the state is terminal or not. 
 
