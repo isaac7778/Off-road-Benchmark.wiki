@@ -1,6 +1,6 @@
 # Document
 1. [Train custom agent](#1.-Train-custom-agent)
-2. [Evaluate custom agent](#2.-How-to-test-custom-agent)
+2. [Evaluate custom agent](#2.-Evaluate-custom-agent)
 
 ## 1. Train custom agent
 ```python
