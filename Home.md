@@ -59,3 +59,28 @@ python main_benchmark.py --load-dir LOADDIR # path of model weight
 ### 3. Use custom reward function
 [get_reward_done](https://github.com/lssac7778/Off-road-Benchmark/blob/main/carla_game/carla_gamev09.py#L504) function generate reward and decide whether the state is terminal or not. 
 
+The input of the function, epinfos (python dictionary) contains various state information which are useful to design reward function. 
+
+keys of the epinfos are as follows:
+
+|key|description|
+|------|---|
+|speed|speed of agent at current timestep (m/s)|
+|prev_speed|speed of agent at previous timestep (m/s)|
+|location|position of agnet at current timestep (x, y)|
+|prev_location|position of agnet at previous timestep (x, y)|
+|passed_wps|list of waypoints that agent have passed| 
+|current_step|current step|
+|mileage|mileage of agent in current timestep (m)|
+|prev_mileage|mileage of agent in previous timestep (m)|
+|track_width|The width of the track on which the agent travels, at current timestep|
+|is_collision|true if agent collide with other objects|
+|nospeedtime_step|number of timestep that speed of agent is lower than certain value|
+|current_heading|angle of agent at current timestep (degree)|
+|paths| |
+|current_wp_index|index of nearest waypoint|
+|prev_paths| |
+|distance_from_center|distance from center of track at current timestep (m)|
+|cumulative_speed|sum of speed from first timestep to current timestep|
+|average_speed|cumulative_speed/current_step|
+
