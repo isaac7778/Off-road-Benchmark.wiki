@@ -63,24 +63,24 @@ The input of the function, epinfos (python dictionary) contains various state in
 
 keys of the epinfos are as follows:
 
-|key|description|
-|------|---|
-|speed|speed of agent at current timestep (m/s)|
-|prev_speed|speed of agent at previous timestep (m/s)|
-|location|position of agnet at current timestep (x, y)|
-|prev_location|position of agnet at previous timestep (x, y)|
-|passed_wps|list of waypoints that agent have passed| 
-|current_step|current step|
-|mileage|mileage of agent in current timestep (m)|
-|prev_mileage|mileage of agent in previous timestep (m)|
-|track_width|The width of the track on which the agent travels, at current timestep|
-|is_collision|true if agent collide with other objects|
-|nospeedtime_step|number of timestep that speed of agent is lower than certain value|
-|current_heading|angle of agent at current timestep (degree)|
-|paths|list of nearest k waypoints at current timestep. more than 1 path could be exist if crossroads exist|
-|current_wp_index|index of nearest waypoint|
-|prev_paths|path at previous timestep|
-|distance_from_center|distance from center of track at current timestep (m)|
-|cumulative_speed|sum of speed from first timestep to current timestep|
-|average_speed|cumulative_speed/current_step|
+|key|Description|Type|
+|------|---|----|
+|speed|speed of agent at current timestep|float (m/s)|
+|prev_speed|speed of agent at previous timestep|float (m/s)|
+|location|position of agnet at current timestep|tuple (x, y)|
+|prev_location|position of agnet at previous timestep|tuple (x, y)|
+|passed_wps|list of waypoints that agent have passed|List| 
+|current_step|current step|int|
+|mileage|mileage of agent in current timestep|float (m)|
+|prev_mileage|mileage of agent in previous timestep|float (m)|
+|track_width|The width of the track on which the agent travels, at current timestep|float|
+|is_collision|true if agent collide with other objects|bool|
+|nospeedtime_step|number of timestep that speed of agent is lower than certain value|int|
+|current_heading|angle of agent at current timestep (degree)|float|
+|paths|list of nearest k waypoints at current timestep. more than 1 path could be exist if crossroads exist|List|
+|current_wp_index|index of nearest waypoint|int|
+|prev_paths|path at previous timestep|List|
+|distance_from_center|distance from center of track at current timestep (m)|float|
+|cumulative_speed|sum of speed from first timestep to current timestep|float|
+|average_speed|cumulative_speed/current_step|float|
 
