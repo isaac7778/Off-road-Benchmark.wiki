@@ -56,7 +56,7 @@ python main_benchmark.py --load-dir LOADDIR # path of model weight
                          --sensor_state # sersor observation is used as state.
                          --port # port of server
 ```
-### 3. Use custom reward function
+## 3. Use custom reward function
 [get_reward_done](https://github.com/lssac7778/Off-road-Benchmark/blob/main/carla_game/carla_gamev09.py#L504) function generate reward and decide whether the state is terminal or not. 
 
 The input of the function, epinfos (python dictionary) contains various state information which are useful to design reward function. 
