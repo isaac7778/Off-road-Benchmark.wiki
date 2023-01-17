@@ -2,6 +2,7 @@
 1. [Train custom agent](#1-train-custom-agent)
 2. [Evaluate custom agent](#2-evaluate-custom-agent)
 3. [Use custom reward function](#3-use-custom-reward-function)
+4. How to import off-road maps to recent CARLA versions? (#4-how-to-import-off-road-maps-to-recent-CARLA-versions?)
 
 ## 1. Train custom agent
 ```python
@@ -84,3 +85,5 @@ keys of the epinfos are as follows:
 |cumulative_speed|sum of speed from first timestep to current timestep|float|
 |average_speed|cumulative_speed/current_step|float|
 
+
+## 4. How to import off-road maps to recent CARLA versions?
