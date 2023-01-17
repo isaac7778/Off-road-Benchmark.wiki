@@ -40,7 +40,7 @@ class AgentWarpper:
     def __call__(self, state, success, done, epinfos):
         """
         Your code here
-        get throttle, steering, brake from yout agent
+        get throttle, steering, brake from your agent
         """
         return [throttle, steering, brake]
 ```
