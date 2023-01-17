@@ -87,3 +87,4 @@ keys of the epinfos are as follows:
 
 
 ## 4. How to import off-road maps into recent CARLA versions?
+See [this](/docs/[Add_Custom_Map_to_Carla.pdf](https://github.com/lssac7778/Off-road-Benchmark/blob/main/docs/Add_Custom_Map_to_Carla.pdf)) document.
